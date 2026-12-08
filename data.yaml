@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['EustachianTubeDysfunction_Retraction', 'Gronnet-Insertion', 'Mastoid-Exploaration-cases', 'Otitis media', 'PERFORATION', 'Tympanic-Membrane', 'Wax', 'normal']
+
+roboflow:
+  workspace: maaz-bhatti
+  project: new-dataset-for-yolo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/maaz-bhatti/new-dataset-for-yolo/dataset/1
